@@ -1,0 +1,96 @@
+Week 14 – Polymorphism in Java
+
+Rep 1–2: Vehicle Inheritance Hierarchy
+
+    Created the Vehicle parent class and Car, Truck, and Motorcycle subclasses.
+
+    What I learned about inheritance: child classes inherit the parent class's methods and variables but can also have its own class variables and methods.
+
+    How polymorphism worked in the fleet demonstration: the parent class is Vehicle which stores the number of wheels and the weight of the vehicle. each child class stores something unique to that type of vehicle and also changes the describe method for each type.
+
+Rep 3: Enhanced-for Loops
+
+    Tested the enhanced-for loop with the vehicle fleet.
+
+    Why changing the loop variable did not modify the original array: changing the loop variable did not modify the original array because it is a local variable to that loop
+
+Rep 4: @Override Annotation
+
+    Removed @Override and intentionally misspelled describe().
+
+    What happened when I compiled the program: it ran just as it did before because java thinks its just another method specific to the car class
+
+    Why @Override is useful: Override is useful because it allows the program to have multiple methods from multiple child classes with the same name as the parent class
+
+Rep 5: The super Keyword
+
+    Used super.costPerMile() in Car.
+
+    How the parent method was reused: used the base costPerMile() method from the parent class and extended it for specifically the car class
+
+Rep 6-7: instanceof and Casting
+
+    Used instanceof to identify Car objects.
+
+    Used casting to access Car-specific information.
+
+    What I learned about casting: java will automatically upcast to the parent class but will not downcast from the parent class to the child class
+
+Rep 8: counter class with static field
+
+    Added Counter class with totalCreated as a static variable
+
+    What I observed about myId and totalCreated: myId is stored in each object and is different for each one, totalCreated is stored in the class which means there is only one of them
+
+Rep 9: Static utility
+
+    Created MathUtils with max() and factorial().
+
+    Difference between static and instance methods: static methods are called independently from an object, and instance methods can only be called on an object
+
+Rep 10: ArrayList
+
+    Converted the Vehicle array into an ArrayList.
+
+    What changed in the code: created an empty array and filled it with new object after it was created
+
+    What stayed the same: for loops stayed the same
+
+    Advantages of using ArrayList: no fixed array length
+
+Rep 11: Independent Polymorphic Hierarchy
+
+    Hierarchy created: animal hierarchy
+
+    Parent class: animal
+
+    Three subclasses: dog, cat, fish
+
+    How polymorphism was demonstrated: parent class stores name, age, and the describe method while the three child classes store class specific information like breed for the dog class and spieces for the fish class. the describe method was also overridden in each subclass
+
+Rep 12: inspect() Method
+
+    Created inspect(Vehicle v).
+
+    Why Java called the Car version of describe(): used car version of describe because java has no object slicing while c++ does
+
+
+Rep 13: Performer Hierarchy
+
+    Created Performer, Musician, Athlete, and Speaker.
+
+    Added five performers to an ArrayList.
+
+    How the enhanced-for loop demonstrated polymorphism: the for loop is called on the parent class but is reference casted to each subclass according to the object type
+
+    What I learned from building an independent hierarchy: 
+
+Final Reflection
+
+    polymorphism is a concept that allows a single method to act differently across multiple object types if they are part of the same part class. it is useful because it cuts down on repeated code and it allows you to store multiple different types of objects in the same array
+
+    The purpose of override is to give two different types of objects the same method that can act differently depending on the type. The purpose of super is to reference the parent class within the child class.
+
+
+
+    AI used to make an outline for this notes file because i hate documentation
